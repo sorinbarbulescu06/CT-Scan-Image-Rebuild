@@ -1,0 +1,5 @@
+Problem: data/practice/tier4_practice.mat
+Runtime: 20.576 s
+PSNR: 26.93 dB
+SSIM: 0.8306
+Iterations: 200

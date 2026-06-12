@@ -1,0 +1,9 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+docker: invalid reference format
+
+Run 'docker run --help' for more information
+make[1]: *** [Makefile:48: run-tier] Error 125
+make: *** [Makefile:93: p1] Error 2
